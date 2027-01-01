@@ -3628,8 +3628,8 @@
     "url": "https://go.vansh.nyc/fh"
   },
   "https://go.vansh.nyc/fm": {
-    "title": "Data Science Intern, Innovation & Technology",
-    "url": "https://go.vansh.nyc/fm"
+    "title": "Rotational AI Intern",
+    "url": "https://go.vansh.nyc/fM"
   },
   "https://go.vansh.nyc/fn": {
     "title": "Software Engineering: Data & Intelligence Intern, Innovation & Technology",
@@ -11210,5 +11210,13 @@
   "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002": {
     "title": "Summer Intern - AI Wireless Research",
     "url": "https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/9001225002"
+  },
+  "https://careers.ibm.com/en_us/careers/jobdetail?jobid=149488": {
+    "title": "AI Native Hardware & Software Codesign Intern",
+    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149488"
+  },
+  "https://go.vansh.nyc/2dy": {
+    "title": "Machine Learning Intern",
+    "url": "https://go.vansh.nyc/2dY"
   }
 }
